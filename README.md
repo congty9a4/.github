@@ -1,1 +1,1 @@
-# .github
+This place is for document.
